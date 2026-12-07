@@ -1,6 +1,8 @@
 {
   branchPrefix: 'renovate/',
-  dependencyDashboard: true,
+  dependencyDashboard: {
+    enabled: true,
+  },
   enabledManagers: ['github-actions', 'npm'],
   ignoreScripts: true,
   internalChecksFilter: 'strict',
