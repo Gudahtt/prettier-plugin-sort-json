@@ -59,7 +59,7 @@ jobs:
           key: ${{ github.sha }}
       - name: Dry Run Publish
         # omit npm-token token to perform dry run publish
-        uses: MetaMask/action-npm-publish@v7
+        uses: MetaMask/action-npm-publish@v8
         env:
           SKIP_PREPACK: true
 
@@ -89,7 +89,7 @@ jobs:
             ./node_modules/.yarn-state.yml
           key: ${{ github.sha }}
       - name: Publish
-        uses: MetaMask/action-npm-publish@v7
+        uses: MetaMask/action-npm-publish@v8
         with:
           dry-run: false
           # This `NPM_TOKEN` needs to be manually set per-repository.
